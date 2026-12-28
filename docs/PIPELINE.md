@@ -153,34 +153,7 @@ lasagna2 export-tags data/demo/flat_spike.lsg2  data/demo/flat_spike_tags.csv
 
 ---
 
-## 6. Viewer: immagini dei segmenti e dell’energia
-
-Il tool `lasagna_viewer.py` prende un CSV di export-tags
-e genera due immagini PNG:
-
-- `*.segments.png` → segmenti nel tempo, colorati per pattern
-- `*.energy.png`   → energia per segmento
-
-Nella demo usiamo la serie `flat_spike`:
-
-```bash
-python tools/lasagna_viewer.py data/demo/flat_spike_tags.csv
-```
-
-Output attesi (accanto al CSV):
-
-- `data/demo/flat_spike_tags.segments.png`
-- `data/demo/flat_spike_tags.energy.png`
-
-Queste immagini mostrano:
-
-- segmenti `flat` ai lati,
-- segmento centrale “attivo” (tipicamente classificato `noisy`)
-- energia concentrata sul segmento centrale (dove c’è lo spike).
-
----
-
-## 7. Demo completa
+## 6. Demo completa
 
 Quando il `Makefile` è configurato, è possibile lanciare l’intera demo con:
 
@@ -193,5 +166,4 @@ che esegue in sequenza:
 1. generazione CSV demo,
 2. encoding in `.lsg2`,
 3. `profiles.csv` + `events.csv` + `clusters.csv`,
-4. export dei tag,
-5. generazione delle PNG per `flat_spike`.
+4. export dei tag in CSV.

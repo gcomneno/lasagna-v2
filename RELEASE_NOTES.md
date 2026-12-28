@@ -1,3 +1,9 @@
+# Unreleased maintenance
+
+- Remove the optional PNG plotting viewers and their development dependency
+  stack. `make demo` still produces encoded data and CSV analysis results;
+  codec APIs, wire formats and benchmark dependencies are unchanged.
+
 # Lasagna 2 — v0.3.0 (2026-10-07)
 
 This release makes the frozen V2 wire format the default encoding path while
