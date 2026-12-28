@@ -76,15 +76,11 @@ def test_requirements_dev_extra_entries_are_documented_tooling() -> None:
 
     extra_names = {_requirement_name(item) for item in requirements} - dev_names
 
-    assert extra_names == {
-        "matplotlib",
-        "pandas",
-    }
+    assert extra_names == {"pandas"}
 
     policy = POLICY.read_text(encoding="utf-8")
 
     assert "pandas" in policy
-    assert "matplotlib" in policy
 
 
 def test_gorilla_reproducibility_pin_is_exact_and_consistent() -> None:

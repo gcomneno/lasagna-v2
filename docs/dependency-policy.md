@@ -144,14 +144,16 @@ qualification evidence.
 
 `requirements-dev.txt` is a broader development/tooling manifest.
 
-It includes the core development dependencies plus analysis/reporting tools:
+It includes the core development dependencies plus the analysis tool:
 
 ```text
 pandas
-matplotlib
 ```
 
-Those analysis packages are not project runtime dependencies and are not part
+The optional graphical viewers have been removed; demo analysis and reporting
+produce CSV outputs without a plotting stack.
+
+This analysis package is not a project runtime dependency and is not part
 of the preferred CI install path in `.github/workflows/ci.yml`, which first
 installs:
 

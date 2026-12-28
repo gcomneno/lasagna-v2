@@ -2,7 +2,7 @@ DEMO_DIR ?= data/demo
 
 .PHONY: demo-alarms demo-alarms-data demo-alarms-encode
 
-demo: demo-profiles demo-events demo-tags demo-viewer
+demo: demo-profiles demo-events demo-tags
 	@echo "✅ Demo completa in $(DEMO_DIR)"
 
 demo-alarms: demo-alarms-encode
@@ -54,7 +54,3 @@ demo-tags: demo-encode
 	lasagna2 export-tags $(DEMO_DIR)/trend.lsg2      $(DEMO_DIR)/trend_tags.csv
 	lasagna2 export-tags $(DEMO_DIR)/sine_noise.lsg2 $(DEMO_DIR)/sine_noise_tags.csv
 	lasagna2 export-tags $(DEMO_DIR)/flat_spike.lsg2 $(DEMO_DIR)/flat_spike_tags.csv
-
-demo-viewer: demo-tags
-	python tools/lasagna_viewer.py $(DEMO_DIR)/flat_spike_tags.csv
-	python tools/alarms_intensity_viewer.py $(DEMO_DIR)/alarms_intensity.csv
